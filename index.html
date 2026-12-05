@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111512">
+  <title>RACHA — Política de Privacidade e Suporte</title>
+  <meta name="description" content="RACHA — A amizade fica. A dívida não. App brasileiro 100% offline para dividir contas, ler notas no aparelho e cobrar via Pix. Política de Privacidade e Suporte.">
+  <style>
+    :root {
+      --bg: #111512;
+      --surface: #181E1A;
+      --surface-alt: #202722;
+      --border: #2C352F;
+      --lime: #C9FA65;
+      --lime-soft: rgba(201, 250, 101, 0.12);
+      --lime-border: rgba(201, 250, 101, 0.32);
+      --ink: #F5F5EF;
+      --muted: #AAB4AC;
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(680px 360px at 85% -60px, rgba(201, 250, 101, 0.10), transparent 70%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--lime);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    /* Topo / Navegação */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0 28px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--ink);
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(145deg, #1F4E2A 0%, #0E2314 100%);
+      border: 1px solid var(--lime-border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      line-height: 1;
+    }
+
+    .nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .nav-pill:hover,
+    .nav-pill:focus-visible {
+      border-color: var(--lime-border);
+      background: var(--surface-alt);
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--lime-soft);
+      border: 1px solid var(--lime-border);
+      color: var(--lime);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .accent {
+      color: var(--lime);
+    }
+
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 64ch;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+
+    .highlight-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .highlight-title {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .highlight-desc {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    /* Seções principais */
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 30px 28px;
+      margin-bottom: 24px;
+      scroll-margin-top: 20px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin: 0 0 6px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.5rem;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    p strong,
+    li strong {
+      color: var(--ink);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .summary-box {
+      background: var(--lime-soft);
+      border: 1px solid var(--lime-border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin: 16px 0 20px;
+    }
+
+    .summary-box p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 0.95rem;
+    }
+
+    /* Suporte */
+    .contact-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin: 18px 0 20px;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-email {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--lime);
+      word-break: break-all;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      background: var(--lime);
+      color: #111512;
+      font-weight: 800;
+      font-size: 0.95rem;
+      transition: opacity 0.15s ease;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus-visible {
+      opacity: 0.92;
+      text-decoration: none;
+    }
+
+    .meta-note {
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding-top: 8px;
+    }
+
+    footer nav {
+      margin-top: 8px;
+      display: inline-flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    @media (max-width: 560px) {
+      .hero,
+      section.card {
+        padding: 22px 18px;
+      }
+
+      .cta-button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="#topo" id="topo" aria-label="RACHA — Início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 4H13.5C16.2 4 18 5.6 18 8.2C18 10.1 16.9 11.5 15.1 12.1L18.5 20H14.9L12 12.8H9.2V20H6V4ZM9.2 10H13.1C14.3 10 15 9.3 15 8.2C15 7.1 14.3 6.5 13.1 6.5H9.2V10Z" fill="#C9FA65"/>
+            <path d="M3.5 20.5L20.5 3.5" stroke="#111512" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M4.2 19.8L19.8 4.2" stroke="#C9FA65" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">RACHA</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação da página">
+        <a class="nav-pill" href="#privacidade">Privacidade</a>
+        <a class="nav-pill" href="#suporte">Suporte</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="titulo-principal">
+        <div class="badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          100% Offline · Sem Login · Sem Anúncios
+        </div>
+        <h1 id="titulo-principal">
+          RACHA — <span class="accent">A amizade fica. A dívida não.</span>
+        </h1>
+        <p class="lead">
+          O <strong>RACHA</strong> é um aplicativo brasileiro feito para dividir contas de bar, restaurante, mercado ou viagem em segundos — direto no seu celular, com leitura local de notas fiscais, cálculo exato em centavos e cobrança via Pix estático (padrão Banco Central).
+        </p>
+
+        <div class="highlights">
+          <div class="highlight-item">
+            <span class="highlight-title">Divisão exata em centavos</span>
+            <p class="highlight-desc">Divisão igual ou por consumo e quantidade, sem erros de arredondamento e sem duplicar taxa de serviço.</p>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">OCR local no aparelho</span>
+            <p class="highlight-desc">Reconhecimento de notas e comandas feito no próprio dispositivo, sem enviar fotos para a nuvem.</p>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">Cobrança Pix direta</span>
+            <p class="highlight-desc">Gera QR Code e Copia e Cola padrão BCB com valor individual pronto para compartilhar no WhatsApp.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacidade" class="card" aria-labelledby="titulo-privacidade">
+        <p class="section-kicker">Transparência total</p>
+        <h2 id="titulo-privacidade">Política de Privacidade</h2>
+
+        <div class="summary-box">
+          <p>
+            <strong>Resumo direto:</strong> o RACHA funciona <strong>100% offline</strong>. Nós não exigimos cadastro ou login, não exibimos anúncios, não usamos rastreadores e <strong>não coletamos nem enviamos</strong> seus dados pessoais, dados financeiros ou fotos de notas fiscais para nenhum servidor externo.
+          </p>
+        </div>
+
+        <h3>1. Nenhum dado coletado ou transmitido</h3>
+        <p>
+          O RACHA foi arquitetado para funcionar inteiramente no seu dispositivo, sem backend remoto nem APIs de terceiros. Todas as informações inseridas no app — nomes de participantes, itens da conta, histórico local, rascunhos e sua chave Pix de recebimento — permanecem armazenadas exclusivamente na memória local do seu aparelho.
+        </p>
+
+        <h3>2. Leitura de notas fiscais (OCR 100% no dispositivo)</h3>
+        <p>
+          Quando você fotografa ou seleciona uma nota fiscal ou comanda, o reconhecimento óptico de caracteres (OCR) é executado <strong>exclusivamente no seu aparelho</strong>, utilizando os motores locais nativos da plataforma (<strong>Apple Vision</strong> no iOS e <strong>Google ML Kit on-device</strong> no Android). Nenhuma imagem, texto ou recibo é enviado a servidores externos ou compartilhado com terceiros.
+        </p>
+
+        <h3>3. Permissões do aparelho</h3>
+        <ul>
+          <li><strong>Câmera:</strong> usada apenas quando você escolhe fotografar uma nota fiscal para leitura local dos itens.</li>
+          <li><strong>Fotos / Biblioteca:</strong> usada apenas para acessar a imagem específica que você selecionar da galeria para leitura local.</li>
+        </ul>
+        <p>
+          O aplicativo não solicita acesso à sua lista de contatos, localização, microfone ou rastreamento entre aplicativos.
+        </p>
+
+        <h3>4. Sem cadastro, sem anúncios e sem rastreadores</h3>
+        <ul>
+          <li>Não é necessário criar conta, informar e-mail ou fazer login para usar o RACHA.</li>
+          <li>O aplicativo não contém SDKs de publicidade, analytics comportamental ou coleta de telemetria remota.</li>
+          <li>O RACHA não processa transações financeiras nem acessa sua conta bancária: ele apenas gera o código <strong>Pix estático (BR Code)</strong> conforme o padrão do Banco Central do Brasil para você compartilhar com quem vai lhe pagar. O controle de recebimento é manual.</li>
+        </ul>
+
+        <h3>5. Compartilhamento voluntário</h3>
+        <p>
+          Quando você toca em compartilhar uma cobrança individual ou resumo pelo WhatsApp ou pelo compartilhamento nativo do sistema, apenas o texto e/ou imagem do QR Code gerados no momento são entregues ao aplicativo de destino escolhido por você.
+        </p>
+
+        <h3>6. Controle e exclusão dos seus dados</h3>
+        <p>
+          Como todos os dados ficam apenas no seu aparelho, você tem controle total sobre eles. É possível apagar contas individuais do histórico ou remover <strong>todos os dados locais</strong> (histórico, rascunho, fotos vinculadas e chave Pix salva) a qualquer momento diretamente nas configurações do app, ou desinstalando o aplicativo.
+        </p>
+
+        <h3>7. Alterações nesta política e contato</h3>
+        <p>
+          Caso futuras versões do RACHA introduzam qualquer funcionalidade que altere o tratamento de dados, esta Política de Privacidade será atualizada antes da publicação correspondente. Dúvidas sobre privacidade podem ser enviadas para <a href="mailto:rachasuporte@gmail.com">rachasuporte@gmail.com</a>.
+        </p>
+
+        <p class="meta-note">
+          Vigência: versão 1.0.0 do aplicativo RACHA · Aplicável às plataformas iOS e Android.
+        </p>
+      </section>
+
+      <section id="suporte" class="card" aria-labelledby="titulo-suporte">
+        <p class="section-kicker">Precisa de ajuda?</p>
+        <h2 id="titulo-suporte">Suporte</h2>
+        <p>
+          Encontrou algum comportamento inesperado, problema na leitura de uma nota fiscal ou tem uma sugestão para deixar o RACHA ainda melhor? Fale diretamente com a nossa equipe por e-mail.
+        </p>
+
+        <div class="contact-box">
+          <div>
+            <span class="contact-label">E-mail oficial de suporte</span>
+            <a class="contact-email" href="mailto:rachasuporte@gmail.com">rachasuporte@gmail.com</a>
+          </div>
+          <a class="cta-button" href="mailto:rachasuporte@gmail.com?subject=Suporte%20RACHA%20v1.0.0">
+            Enviar e-mail de suporte
+          </a>
+        </div>
+
+        <h3>Como agilizar seu atendimento</h3>
+        <p>Ao relatar um problema ou enviar uma sugestão, inclua se possível:</p>
+        <ul>
+          <li><strong>Modelo do aparelho e versão do sistema</strong> (ex.: iPhone 15 · iOS 18 ou Android 14).</li>
+          <li><strong>Versão do RACHA</strong> instalada no aparelho.</li>
+          <li><strong>Passo a passo curto</strong> do que aconteceu e o que você esperava ver na tela.</li>
+          <li><strong>Para sugestões:</strong> conte em qual situação real (bar, restaurante, mercado, viagem) a melhoria ajudaria.</li>
+        </ul>
+
+        <p class="meta-note">
+          <strong>Segurança:</strong> por precaução, nunca envie senhas, dados bancários confidenciais ou fotos contendo CPF completo ou informações sensíveis no e-mail de suporte.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div>RACHA — A amizade fica. A dívida não.</div>
+      <nav aria-label="Links do rodapé">
+        <a href="#privacidade">Política de Privacidade</a>
+        <a href="#suporte">Suporte</a>
+        <a href="mailto:rachasuporte@gmail.com">rachasuporte@gmail.com</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
